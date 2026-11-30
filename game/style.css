@@ -1,0 +1,44 @@
+/* Cinder Atoll — the page around the game. One job: centre the canvas on
+   a dark sea and keep the frame quiet, so the game is the whole picture. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #08131f;
+  color: #f7efdc;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+canvas#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  border: 2px solid #e8cf9a;
+  border-radius: 10px;
+  background: #12808d;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+}
+
+p.foot {
+  margin: 0;
+  max-width: 1280px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c9b8a0;
+}
